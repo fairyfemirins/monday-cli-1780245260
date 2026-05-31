@@ -1,0 +1,8 @@
+setup.py
+monday_cli.egg-info/PKG-INFO
+monday_cli.egg-info/SOURCES.txt
+monday_cli.egg-info/dependency_links.txt
+monday_cli.egg-info/entry_points.txt
+monday_cli.egg-info/requires.txt
+monday_cli.egg-info/top_level.txt
+tests/test_api.py
